@@ -1,4 +1,6 @@
 # @appteam6/generator-github-create
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FDomoApps%2Fgenerator-github-create.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2FDomoApps%2Fgenerator-github-create?ref=badge_shield)
+
 Yeoman generator for github authentication, create repository, local git initialization, and local commit and push.
 
 ## Installation
@@ -41,3 +43,7 @@ yo github-create:authenticate --help
 Checkout the these generators to see how they all work together.
 * https://github.com/modern-mean/generator-modern-mean/blob/master/src/generators/module/index.es6
 * https://github.com/trainerbill/generator-github-create/blob/master/src/generators/app/index.es6
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FDomoApps%2Fgenerator-github-create.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2FDomoApps%2Fgenerator-github-create?ref=badge_large)
